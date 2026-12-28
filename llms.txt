@@ -5,13 +5,14 @@
 ## Identity
 - Full Name: M. Mabrur Riyamasey Mas'ud
 - Credentials: S.Kom. (Universitas Satya Negara Indonesia) · LL.B. Candidate (Universitas Esa Unggul, GPA 3.77/4.00, expected 2027)
-- Current Primary Role: Head of Information Technology & Data Governance, SMP Muhammadiyah 35 Jakarta (Oct 2023 – Present)
-- Legal Practice (Part-time): Paralegal & Legal Researcher, Dr. Sudjanto Sudiana, S.H. & Rekan (Mar 2025 – Present)
+- Primary Role (Full-Time): Head of Information Technology & Data Governance, SMP Muhammadiyah 35 Jakarta (Oct 2023 – Present)
+- Independent Product (Founder): Founder & Systems Architect, JilidSatu.id — MPA Ahlul Wafa (2025 – Present)
+- Legal Practice (Part-Time): Paralegal & Legal Researcher, Dr. Sudjanto Sudiana, S.H. & Rekan (Mar 2025 – Present)
 - Location: Jakarta, Indonesia (open to Indonesia hybrid & remote global opportunities)
 
 ## Flagship Work
-- [MUGAMA Digital Ecosystem](https://smpmuh35jkt.sch.id/): Hardened school portal (Hostinger CDN, Wordfence, Grade A+ headers), MUGAMA-Exam CBT (Android APK & Windows Desktop, 195+ k6 concurrent load tested), PHP/MySQL E-Modul, SIM MUGAMA (RBAC aligned with UU PDP No. 27/2022).
-- [JilidSatu.id](https://jilidsatu.id/): Multi-portal EdTech & Qur'anic reference platform (4 role-separated workspaces, custom REST API, 114-surah interactive reference, daily prayers, 2027 Islamic calendar, regional prayer schedules).
+- [MUGAMA Digital Ecosystem](https://smpmuh35jkt.sch.id/): Hardened school portal (Hostinger CDN & Wordfence WAF, Grade A+ security headers), MUGAMA-Exam CBT (Android APK & Windows Desktop, 195+ k6 concurrent load tested), PHP/MySQL E-Modul, SIM MUGAMA (RBAC aligned with UU PDP No. 27/2022).
+- [JilidSatu.id](https://jilidsatu.id/): Four-portal EdTech & Qur'anic reference platform (Student, Teacher, Owner, Partner), role-isolated sessions, custom REST API, 114-surah interactive Tajwid Al-Qur'an, 40 daily prayers, 2027 Islamic calendar, and 514-city prayer schedules (PageSpeed 94/94, AI Readiness 100/100).
 - [Glints-Hunter-Auto-Apply](https://github.com/ramsezbrags/Glints-Hunter-Auto-Apply): Open-source local-first Electron, TypeScript & Node.js desktop/CLI client for REST/GraphQL APIs with dry-run defaults, local-only credential storage, and HTTP 429 cooldown handling (upstream core credited to ReverserID/Glints-Bot-Apply).
 
 ## Publications & Profiles
