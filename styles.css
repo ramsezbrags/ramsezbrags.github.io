@@ -778,6 +778,44 @@ html[data-theme="dark"] .sec-stamp {
   max-width: 62ch;
 }
 
+/* ===== P-40 Warhawk beside Stacked Case Files Header ===== */
+.sec-head-p40 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 470px);
+  gap: 16px 28px;
+  align-items: end;
+  margin-bottom: 26px;
+}
+.sec-head-p40 .sec-head {
+  margin-bottom: 0;
+}
+.p40-header-slot {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  pointer-events: none;
+  min-width: 0;
+}
+.p40-sticker {
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  transform: rotate(-4deg);
+  filter: drop-shadow(6px 6px 0 rgba(13, 13, 13, 0.85));
+  animation: p40Float 4.2s ease-in-out infinite;
+  will-change: transform;
+}
+html[data-theme="dark"] .p40-sticker {
+  filter: drop-shadow(6px 6px 0 rgba(230, 46, 45, 0.72));
+}
+@keyframes p40Float {
+  0%, 100% { transform: rotate(-4deg) translateY(0px); }
+  50% { transform: rotate(-3.2deg) translateY(-6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .p40-sticker { animation: none !important; transform: rotate(-4deg); }
+}
+
 /* ===== SIGNATURE: Sticky Stacked Deck Case Studies ===== */
 .stack-section {
   padding-bottom: clamp(72px, 8vw, 120px);
@@ -1336,191 +1374,7 @@ html[data-theme="dark"] .cred-issuer { color: var(--term) !important; }
   color: var(--muted);
 }
 
-/* ===== Pathway to Advocate Stamp Track (UU No. 18/2003) ===== */
-.pathway-band {
-  margin-top: 28px;
-  background: var(--card);
-  border: 3px solid var(--border);
-  box-shadow: var(--shadow);
-  padding: 24px;
-}
-html[data-theme="dark"] .pathway-band {
-  background: var(--term-bg);
-  border-color: var(--border);
-  box-shadow: 6px 6px 0 var(--crimson);
-}
-.pathway-head h3 {
-  font-family: var(--display);
-  font-size: clamp(1.55rem, 2.8vw, 2.15rem);
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  margin: 0 0 8px;
-  line-height: 1.05;
-  color: var(--ink);
-}
-.pathway-sub {
-  margin: 0 0 18px;
-  padding: 10px 12px;
-  border-left: 4px solid var(--crimson);
-  background: var(--bg);
-  font-family: var(--mono);
-  font-size: 11.5px;
-  line-height: 1.55;
-  color: var(--ink);
-  overflow-wrap: anywhere;
-}
-html[data-theme="dark"] .pathway-sub {
-  border-left-color: var(--term);
-  background: #0E140E;
-  color: var(--term);
-}
-.pathway-grid {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 12px;
-}
-.pw-node {
-  min-width: 0;
-  padding: 14px 12px;
-  background: var(--bg);
-  color: var(--ink);
-  border: 3px solid var(--border);
-  box-shadow: 4px 4px 0 #0D0D0D;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-html[data-theme="dark"] .pw-node {
-  background: #121212;
-  border-color: #3E3E3E;
-  box-shadow: 4px 4px 0 #2A2A2A;
-}
-.pw-node.is-active {
-  background: var(--crimson);
-  color: #F5EFE0;
-  border-color: #0D0D0D;
-  box-shadow: 5px 5px 0 #0D0D0D;
-}
-html[data-theme="dark"] .pw-node.is-active {
-  background: #0A0A0A;
-  color: #F3EFE6;
-  border-color: var(--term);
-  box-shadow: 5px 5px 0 var(--crimson);
-}
-.pw-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-}
-.pw-num {
-  font-family: var(--display);
-  font-size: 1.5rem;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-}
-.pw-status {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 3px 6px;
-  font-family: var(--mono);
-  font-size: 9.5px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  border: 2px solid currentColor;
-  white-space: nowrap;
-}
-.pw-node.is-active .pw-status {
-  background: #0D0D0D;
-  color: #F5EFE0;
-  border-color: #0D0D0D;
-}
-html[data-theme="dark"] .pw-node.is-active .pw-status {
-  background: var(--term);
-  color: #0A0A0A;
-  border-color: var(--term);
-}
-.pw-node.is-next .pw-status {
-  background: var(--ink);
-  color: var(--bg);
-  border-color: var(--ink);
-}
-.pw-node.is-target .pw-status {
-  background: var(--brass);
-  color: #0D0D0D;
-  border-color: #0D0D0D;
-}
-.pw-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #39FF14;
-  animation: pwPulse 1.5s ease-in-out infinite;
-}
-html[data-theme="dark"] .pw-dot { background: #0A0A0A; }
-@keyframes pwPulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.35; transform: scale(0.8); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .pw-dot { animation: none; }
-}
-.pw-node h4 {
-  font-family: var(--subhead);
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: 0.03em;
-  margin: 0;
-  overflow-wrap: anywhere;
-}
-.pw-node p {
-  margin: 0;
-  font-size: 12px;
-  line-height: 1.45;
-  color: var(--muted);
-  overflow-wrap: anywhere;
-}
-.pw-node.is-active p { color: #F5EFE0; }
-html[data-theme="dark"] .pw-node.is-active p { color: #E2F8DE; }
 
-/* ===== P-40 Warhawk Seam-Breaking Sticker ===== */
-.contact-wrap {
-  position: relative;
-  overflow-x: clip;
-}
-.p40-sticker-row {
-  position: relative;
-  z-index: 5;
-  display: flex;
-  justify-content: flex-end;
-  pointer-events: none;
-  margin-top: -88px;
-  margin-bottom: -62px;
-  padding-right: clamp(12px, 5vw, 72px);
-}
-.p40-sticker {
-  width: clamp(240px, 34vw, 410px);
-  height: auto;
-  transform: rotate(-6deg);
-  filter: drop-shadow(6px 6px 0 rgba(13, 13, 13, 0.85));
-  animation: p40Float 4.2s ease-in-out infinite;
-  will-change: transform;
-}
-html[data-theme="dark"] .p40-sticker {
-  filter: drop-shadow(6px 6px 0 rgba(230, 46, 45, 0.72));
-}
-@keyframes p40Float {
-  0%, 100% { transform: rotate(-6deg) translateY(0px); }
-  50% { transform: rotate(-5.2deg) translateY(-6px); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .p40-sticker { animation: none !important; transform: rotate(-6deg); }
-}
 
 /* ===== High-Roller Contact Band & Footer ===== */
 .contact-band {
@@ -1750,21 +1604,12 @@ html[data-theme="dark"] .drawer-eyebrow { color: var(--term); }
   html[data-theme="dark"] .docket-details { box-shadow: 4px 4px 0 var(--crimson); }
   .docket-panel { padding: 12px; }
   .docket-summary { font-size: 11px; padding: 10px 12px; }
-  .pathway-band { padding: 16px 14px; }
-  .p40-sticker-row { justify-content: center; margin-top: 0; margin-bottom: -36px; padding-right: 0; background: var(--surface); }
-  .p40-sticker { width: min(86vw, 290px); }
 }
 
-@media (max-width: 900px) {
-  .pathway-grid {
-    grid-template-columns: 1fr;
-    gap: 10px;
-    border-left: 4px solid var(--crimson);
-    padding-left: 14px;
-  }
-  html[data-theme="dark"] .pathway-grid {
-    border-left-color: var(--term);
-  }
+@media (max-width: 860px) {
+  .sec-head-p40 { grid-template-columns: 1fr; gap: 16px; }
+  .p40-header-slot { justify-content: center; }
+  .p40-sticker { max-width: min(88vw, 320px); }
 }
 
 @media (max-width: 720px) {
