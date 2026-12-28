@@ -1,4 +1,4 @@
-/* Constructivist Tech-Punk Portfolio — Pure Vanilla JS (Zero innerHTML) */
+/* Constructivist Tech-Punk Portfolio — Pure Vanilla JS (Safe DOM APIs only) */
 (function () {
   'use strict';
 
