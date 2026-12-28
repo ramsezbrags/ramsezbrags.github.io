@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" aria-hidden="true">
+  <defs>
+    <!-- Coarse risograph halftone dot pattern for silkscreen shading -->
+    <pattern id="p40-halftone" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <circle cx="3" cy="3" r="2.1" fill="#0D0D0D" fill-opacity="0.34"/>
+    </pattern>
+    <pattern id="p40-halftone-red" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <circle cx="3" cy="3" r="1.8" fill="#D62828" fill-opacity="0.55"/>
+    </pattern>
+    <!-- Metallic nose/fuselage clip paths -->
+    <clipPath id="p40-fuse-clip">
+      <path d="M126 196 L388 158 L416 118 L522 114 L568 148 L742 156 L772 178 L774 268 L740 302 L646 312 L578 292 L505 272 L162 238 L126 226 Z"/>
+    </clipPath>
+    <clipPath id="p40-mouth-clip">
+      <path d="M582 222 C618 202, 706 198, 766 218 L769 266 C734 294, 668 302, 608 286 C588 280, 574 252, 582 222 Z"/>
+    </clipPath>
+    <clipPath id="p40-spinner-clip">
+      <path d="M770 176 C806 184, 836 206, 858 220 C836 238, 804 258, 770 264 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Constructivist speed slashes (tightly hugged to silhouette, transparent alpha) -->
+  <g stroke-linecap="square">
+    <polygon points="18,176 118,168 112,175 24,183" fill="#D62828"/>
+    <polygon points="6,204 128,194 122,203 14,213" fill="#0D0D0D"/>
+    <polygon points="44,234 152,222 146,230 50,242" fill="#D62828"/>
+    <polygon points="88,262 246,244 238,252 94,270" fill="#0D0D0D"/>
+    <polygon points="184,334 310,308 304,316 190,342" fill="#D62828"/>
+    <polygon points="68,142 126,136 122,143 72,149" fill="#C8A24A"/>
+  </g>
+
+  <!-- Far horizontal stabilizer & far wing peeking ahead in low-angle 3/4 view -->
+  <g>
+    <!-- Far tailplane -->
+    <polygon points="122,202 204,196 198,214 114,214" fill="#2A2D27" stroke="#0D0D0D" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Far (starboard) wing + leading edge guns -->
+    <path d="M562 242 L794 252 C812 254, 816 266, 796 270 L534 274 Z" fill="#262923" stroke="#0D0D0D" stroke-width="5.5" stroke-linejoin="round"/>
+    <rect x="708" y="255" width="38" height="4.5" fill="#0D0D0D"/>
+    <rect x="726" y="262" width="36" height="4.5" fill="#0D0D0D"/>
+  </g>
+
+  <!-- Spinning propeller disc motion-blur arc + aggressive dark blades -->
+  <g>
+    <ellipse cx="772" cy="220" rx="22" ry="132" transform="rotate(-8 772 220)" fill="#F5EFE0" fill-opacity="0.22" stroke="#0D0D0D" stroke-width="3.5" stroke-dasharray="28 14 54 16"/>
+    <ellipse cx="772" cy="220" rx="14" ry="104" transform="rotate(-8 772 220)" fill="none" stroke="#D62828" stroke-width="4" stroke-dasharray="36 22"/>
+    <!-- Upper blade -->
+    <path d="M766 212 C758 158, 760 100, 774 66 C784 62, 792 68, 790 88 C786 130, 782 178, 776 212 Z" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="3"/>
+    <path d="M769 86 L787 82 L788 94 L768 98 Z" fill="#C8A24A"/>
+    <!-- Lower blade -->
+    <path d="M764 228 C754 282, 742 338, 748 370 C756 378, 766 374, 770 352 C776 310, 778 264, 776 228 Z" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="3"/>
+    <path d="M747 352 L768 350 L766 362 L749 364 Z" fill="#C8A24A"/>
+    <!-- Crimson blade glint streaks -->
+    <path d="M750 112 L758 168" stroke="#D62828" stroke-width="4"/>
+    <path d="M786 286 L776 340" stroke="#D62828" stroke-width="4"/>
+  </g>
+
+  <!-- Vertical Stabilizer & Classic Rounded P-40 Rudder -->
+  <g>
+    <path d="M104 224 L132 104 C138 78, 160 66, 184 74 C202 80, 212 104, 218 148 L228 190 L122 232 Z" fill="#3B4037" stroke="#0D0D0D" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Rudder highlight & crimson flash stripe -->
+    <path d="M138 112 C144 88, 164 78, 182 84 L188 196 L116 218 Z" fill="#494F44"/>
+    <polygon points="108,210 198,176 202,194 106,226" fill="#D62828"/>
+    <polygon points="122,158 208,132 212,148 118,174" fill="#F5EFE0" fill-opacity="0.86"/>
+    <!-- Tail fin stencil "M.M." -->
+    <text x="150" y="128" font-family="Impact, 'Arial Black', sans-serif" font-size="25" font-weight="900" letter-spacing="1" fill="#0D0D0D" transform="rotate(-7 150 128)">M.M.</text>
+    <!-- Rudder hinge seam -->
+    <line x1="168" y1="76" x2="152" y2="218" stroke="#0D0D0D" stroke-width="3.5" stroke-dasharray="16 6"/>
+  </g>
+
+  <!-- Main Fuselage Body -->
+  <g>
+    <!-- Solid outer sticker backing rim for dark-mode pop -->
+    <path d="M120 196 L384 156 L414 114 L524 110 L570 144 L744 152 L776 175 L778 270 L744 306 L646 317 L576 297 L502 276 L156 242 L120 229 Z" fill="#0D0D0D"/>
+    <!-- Main fuselage olive-charcoal fill -->
+    <path d="M126 196 L388 158 L416 118 L522 114 L568 148 L742 156 L772 178 L774 268 L740 302 L646 312 L578 292 L505 272 L162 238 L126 226 Z" fill="#3C4238" stroke="#0D0D0D" stroke-width="6" stroke-linejoin="round"/>
+
+    <g clip-path="url(#p40-fuse-clip)">
+      <!-- Cream sunlit top spine (Constructivist 2-tone pop) -->
+      <path d="M120 196 L568 144 L778 166 L778 190 L556 176 L392 184 L120 206 Z" fill="#F5EFE0" fill-opacity="0.9"/>
+      <!-- Mid bone-olive bevel band -->
+      <path d="M120 204 L574 172 L776 188 L776 214 L560 206 L120 218 Z" fill="#545B4D"/>
+      <!-- Heavy lower belly shadow -->
+      <path d="M120 218 L560 208 L776 232 L776 320 L120 320 Z" fill="#232620"/>
+      <!-- Halftone silkscreen shading over lower rear fuselage -->
+      <rect x="120" y="198" width="465" height="118" fill="url(#p40-halftone)"/>
+      <!-- Diagonal crimson punk racing stripe across mid fuselage -->
+      <polygon points="244,174 294,168 268,266 216,258" fill="#D62828"/>
+      <polygon points="298,167 314,165 288,269 272,267" fill="#F5EFE0"/>
+      <!-- Panel seam lines -->
+      <line x1="340" y1="160" x2="334" y2="256" stroke="#0D0D0D" stroke-width="2.5"/>
+      <line x1="422" y1="158" x2="418" y2="268" stroke="#0D0D0D" stroke-width="2.5"/>
+      <line x1="566" y1="146" x2="562" y2="288" stroke="#0D0D0D" stroke-width="3"/>
+      <line x1="726" y1="154" x2="726" y2="306" stroke="#0D0D0D" stroke-width="2.5"/>
+      <!-- Chin radiator intake grille rim -->
+      <path d="M742 252 L776 250 L776 286 L740 302 Z" fill="#0D0D0D"/>
+      <line x1="746" y1="264" x2="774" y2="261" stroke="#C8A24A" stroke-width="2.5"/>
+      <line x1="745" y1="274" x2="774" y2="271" stroke="#C8A24A" stroke-width="2.5"/>
+      <line x1="744" y1="284" x2="774" y2="281" stroke="#C8A24A" stroke-width="2.5"/>
+      <!-- Stenciled punk exhaust cheek brass strip -->
+      <rect x="578" y="182" width="128" height="16" rx="2" fill="#181818" stroke="#0D0D0D" stroke-width="2.5"/>
+      <!-- 6 angled brass/cream exhaust stacks -->
+      <g fill="#C8A24A" stroke="#0D0D0D" stroke-width="2">
+        <polygon points="586,184 598,184 594,196 582,196"/>
+        <polygon points="606,184 618,184 614,196 602,196"/>
+        <polygon points="626,184 638,184 634,196 622,196"/>
+        <polygon points="646,184 658,184 654,196 642,196"/>
+        <polygon points="666,184 678,184 674,196 662,196"/>
+        <polygon points="686,184 698,184 694,196 682,196"/>
+      </g>
+      <!-- Rivets (brass micro dots) -->
+      <g fill="#C8A24A" fill-opacity="0.85">
+        <circle cx="556" cy="166" r="2.2"/><circle cx="556" cy="184" r="2.2"/><circle cx="556" cy="202" r="2.2"/><circle cx="556" cy="220" r="2.2"/>
+        <circle cx="430" cy="176" r="2"/><circle cx="430" cy="196" r="2"/><circle cx="430" cy="216" r="2"/>
+        <circle cx="350" cy="182" r="2"/><circle cx="350" cy="202" r="2"/><circle cx="350" cy="222" r="2"/>
+      </g>
+      <!-- Three aggressive crimson gill vents behind shark mouth -->
+      <g fill="#D62828" stroke="#0D0D0D" stroke-width="2.2">
+        <path d="M558 218 L572 214 L562 270 L548 268 Z"/>
+        <path d="M538 220 L552 216 L542 266 L528 264 Z"/>
+        <path d="M518 222 L532 218 L522 262 L508 260 Z"/>
+      </g>
+    </g>
+
+    <!-- Crisp re-stroked fuselage outline -->
+    <path d="M126 196 L388 158 L416 118 L522 114 L568 148 L742 156 L772 178 L774 268 L740 302 L646 312 L578 292 L505 272 L162 238 L126 226 Z" fill="none" stroke="#0D0D0D" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Cockpit Greenhouse Canopy -->
+  <g>
+    <path d="M396 156 L422 121 L516 118 L556 150 Z" fill="#182226" stroke="#0D0D0D" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Angled cream specular glass glare -->
+    <polygon points="428,125 456,124 438,152 409,153" fill="#F5EFE0" fill-opacity="0.78"/>
+    <polygon points="478,123 498,123 482,150 462,151" fill="#F5EFE0" fill-opacity="0.48"/>
+    <!-- Canopy frames -->
+    <line x1="454" y1="120" x2="446" y2="154" stroke="#0D0D0D" stroke-width="4.5"/>
+    <line x1="496" y1="119" x2="500" y2="152" stroke="#0D0D0D" stroke-width="4.5"/>
+    <line x1="528" y1="126" x2="532" y2="150" stroke="#0D0D0D" stroke-width="4"/>
+    <!-- Radio antenna mast behind canopy -->
+    <line x1="382" y1="158" x2="366" y2="96" stroke="#0D0D0D" stroke-width="4.5" stroke-linecap="square"/>
+    <line x1="366" y1="98" x2="184" y2="82" stroke="#0D0D0D" stroke-width="1.8" stroke-dasharray="6 4"/>
+  </g>
+
+  <!-- Clean Punk Stencils on Fuselage: "JKT // 01" and "P-40" -->
+  <g>
+    <text x="328" y="216" font-family="Impact, 'Arial Black', sans-serif" font-size="33" font-weight="900" letter-spacing="1.5" fill="#F5EFE0" stroke="#0D0D0D" stroke-width="1.6" paint-order="stroke" transform="rotate(-3 328 216)">JKT // 01</text>
+    <rect x="488" y="162" width="66" height="22" fill="#0D0D0D" transform="rotate(-2 521 173)"/>
+    <text x="494" y="179" font-family="'Courier New', monospace" font-size="16" font-weight="900" letter-spacing="1" fill="#C8A24A" transform="rotate(-2 521 173)">P-40</text>
+  </g>
+
+  <!-- Near (Port) Wing Sweeping Toward Viewer in Dynamic 3/4 Perspective -->
+  <g>
+    <path d="M518 232 L252 308 C236 314, 240 330, 268 332 L548 292 C572 288, 586 270, 580 248 Z" fill="#3B4237" stroke="#0D0D0D" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Sunlit wing leading-edge bevel + crimson punk stripe -->
+    <path d="M516 236 L256 310 C252 312, 254 318, 266 318 L534 256 Z" fill="#F5EFE0" fill-opacity="0.88"/>
+    <polygon points="348,284 396,270 420,308 370,316" fill="#D62828"/>
+    <polygon points="400,269 414,265 438,306 424,308" fill="#F5EFE0"/>
+    <!-- Halftone shadow edge along trailing edge -->
+    <path d="M270 322 L552 276 L546 290 L272 330 Z" fill="url(#p40-halftone)"/>
+    <!-- Three protruding wing gun barrels (.50 cal silhouettes) -->
+    <line x1="358" y1="316" x2="320" y2="334" stroke="#0D0D0D" stroke-width="5.5" stroke-linecap="square"/>
+    <line x1="398" y1="308" x2="364" y2="326" stroke="#0D0D0D" stroke-width="5.5" stroke-linecap="square"/>
+    <line x1="436" y1="300" x2="404" y2="318" stroke="#0D0D0D" stroke-width="5.5" stroke-linecap="square"/>
+    <!-- Wing root fillet seam -->
+    <path d="M468 242 C514 230, 566 236, 582 256" fill="none" stroke="#0D0D0D" stroke-width="4"/>
+  </g>
+
+  <!-- ICONIC SNARLING P-40 SHARK-MOUTH NOSE ART -->
+  <g>
+    <!-- Heavy black outer lip frame -->
+    <path d="M578 220 C616 196, 708 192, 770 214 L773 268 C734 299, 666 308, 604 290 C580 282, 568 250, 578 220 Z" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="4" stroke-linejoin="round"/>
+    <g clip-path="url(#p40-mouth-clip)">
+      <!-- Deep crimson mouth cavity + halftone throat -->
+      <rect x="572" y="196" width="206" height="114" fill="#9E1616"/>
+      <ellipse cx="640" cy="252" rx="74" ry="38" fill="#540A0A"/>
+      <rect x="572" y="218" width="120" height="72" fill="url(#p40-halftone-red)"/>
+      <!-- Sweeping aggressive crimson tongue -->
+      <path d="M590 282 C628 248, 686 244, 728 258 C692 276, 636 286, 594 290 Z" fill="#D62828" stroke="#0D0D0D" stroke-width="2.5"/>
+      <!-- Upper row of huge jagged white shark teeth -->
+      <path d="M582 222 L598 242 L606 218 L620 248 L630 214 L644 252 L656 210 L670 250 L682 208 L698 246 L710 208 L724 246 L736 210 L750 248 L762 214 L770 236 L770 198 L580 200 Z" fill="#FBF7EC" stroke="#0D0D0D" stroke-width="3" stroke-linejoin="miter"/>
+      <!-- Lower row of huge jagged white shark teeth -->
+      <path d="M590 282 L606 254 L618 286 L632 252 L646 288 L660 250 L676 288 L690 252 L704 286 L718 254 L732 284 L746 256 L760 278 L770 258 L772 302 L588 302 Z" fill="#FBF7EC" stroke="#0D0D0D" stroke-width="3" stroke-linejoin="miter"/>
+      <!-- Upper red gum rim -->
+      <path d="M578 220 C618 198, 706 196, 770 218 L770 208 C706 186, 616 188, 578 210 Z" fill="#D62828"/>
+    </g>
+    <!-- Bold lip accent stroke -->
+    <path d="M578 220 C616 196, 708 192, 770 214" fill="none" stroke="#D62828" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M582 222 C618 202, 706 198, 766 218 L769 266 C734 294, 668 302, 608 286 C588 280, 574 252, 582 222 Z" fill="none" stroke="#0D0D0D" stroke-width="5"/>
+  </g>
+
+  <!-- Fierce Glaring Painted Shark Eye -->
+  <g>
+    <!-- Cream-white sclera -->
+    <path d="M684 186 C698 168, 730 164, 748 176 C736 190, 708 196, 684 186 Z" fill="#FBF7EC" stroke="#0D0D0D" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Crimson iris + jet-black fierce pupil -->
+    <circle cx="722" cy="179" r="8.5" fill="#D62828" stroke="#0D0D0D" stroke-width="2.5"/>
+    <circle cx="724" cy="179" r="4.2" fill="#0D0D0D"/>
+    <circle cx="726" cy="176.5" r="1.6" fill="#FBF7EC"/>
+    <!-- Heavy snarling brow slash -->
+    <path d="M676 175 L746 160 L752 169 L684 182 Z" fill="#0D0D0D"/>
+    <!-- Brass cheek flare -->
+    <polygon points="694,167 720,162 718,168 692,172" fill="#C8A24A"/>
+  </g>
+
+  <!-- Punk Crimson (#D62828) Pointed Propeller Spinner Nosecone -->
+  <g>
+    <path d="M770 176 C806 184, 836 206, 858 220 C836 238, 804 258, 770 264 Z" fill="#D62828" stroke="#0D0D0D" stroke-width="6" stroke-linejoin="round"/>
+    <g clip-path="url(#p40-spinner-clip)">
+      <!-- Cream racing band around spinner base -->
+      <rect x="770" y="170" width="16" height="100" fill="#F5EFE0"/>
+      <!-- Jet black lower shadow arc -->
+      <path d="M770 232 C806 236, 834 228, 862 218 L862 270 L770 270 Z" fill="#0D0D0D" fill-opacity="0.45"/>
+      <!-- Specular white-cream glint on upper nosecone -->
+      <polygon points="790,186 846,214 838,218 788,196" fill="#FBF7EC" fill-opacity="0.72"/>
+      <!-- Halftone dot rim -->
+      <rect x="772" y="218" width="90" height="48" fill="url(#p40-halftone)"/>
+    </g>
+    <path d="M770 176 C806 184, 836 206, 858 220 C836 238, 804 258, 770 264 Z" fill="none" stroke="#0D0D0D" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Tip bullet spike -->
+    <polygon points="852,216 868,220 852,224" fill="#0D0D0D"/>
+  </g>
+
+  <!-- Crisp rear tailwheel nub peeking out -->
+  <circle cx="176" cy="242" r="8" fill="#0D0D0D"/>
+  <circle cx="176" cy="242" r="3" fill="#C8A24A"/>
+</svg>
